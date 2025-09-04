@@ -1,0 +1,39 @@
+CBR                     Correlation bias reduction (CBR)
+RFE                     Recursive feature elimination (RFE)
+as.data.frame.varReduct
+                        varReduct to dataframe
+as.datatable            DT::datatable S3 casting method
+as.datatable.varReduct
+                        varReduct to DT::datatable
+as.trainRF              Coerce to a trainRF object
+clfAIC                  Classification AIC
+elbowRule               Elbow Rule - line method
+elbowRulePlot           Elbow Rule - line method plot
+forwardSelect           Forward variable selection
+get_clusters            Get variable clusters based on variable
+                        importance gaps (differences)
+groupImp                Extract group variable importance
+groupImpPlot            Group variable importance plot
+groupImpRF              Random forest with permutation-based group
+                        variable importance
+hasheq                  Equivalence class removal function using hashes
+importance              Dynamically load the importance function from
+                        randomForest instad of exporting it here
+importance.default      Default behavior for importance of unknown
+                        object
+importance.randomForest
+                        This is in really poor form, but forcing R to
+                        use a private function is the only work around
+                        I've found to allowing us to access importance
+                        functions for randomForest, ranger, and
+                        varReduct classes simultaneously.
+importance.varReduct    varReduct importance function
+parallelRF              Parallel random forest
+parkinsons              The Parkinson's disease data
+plot.varReduct          Variable reduction visualization
+preprocess.default      Preprocessing of predictor variables and the
+                        response variable
+print.trainRF           Print 'trainRF' object
+regAIC                  Regression AIC
+trainRF.default         A wrapper function of random forest algorithms
+varReduct.default       Variable reduction

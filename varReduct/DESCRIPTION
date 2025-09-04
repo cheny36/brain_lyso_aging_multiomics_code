@@ -1,0 +1,22 @@
+Package: varReduct
+Title: Variable reduction
+Version: 0.0.0.9000
+Depends: R (>= 3.5.0)
+Authors@R: 
+    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"),
+           comment = c(ORCID = "YOUR-ORCID-ID"))
+Description: Variable reduction using random forest algorithms
+License: GPL (>= 3)
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.1
+Imports: stats, parallel, digest, ggplot2, plyr, cowplot, magrittr,
+        dplyr, randomForest, caret, ranger, zoo
+Suggests: knitr
+VignetteBuilder: knitr
+NeedsCompilation: yes
+Packaged: 2025-05-23 17:30:59 UTC; yi
+Author: First Last [aut, cre] (YOUR-ORCID-ID)
+Maintainer: First Last <first.last@example.com>
+Built: R 4.3.1; aarch64-apple-darwin20.0.0; 2025-05-23 17:31:01 UTC; unix
